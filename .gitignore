@@ -1,0 +1,22 @@
+# PROSPIE and the cycling data are downloaded by the code and checked by MD5, so they are never committed.
+# The synthetic CSV files in data/ are derived from PROSPIE (CC BY-NC 4.0) and are not committed.
+data/
+*.xlsx
+*.xls
+*.parquet
+*.zip
+# Cached results
+*.pkl
+*.pkl.gz
+*.joblib
+Netsu_*_results/
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# Operating system files
+.DS_Store
+Thumbs.db
